@@ -4,6 +4,8 @@ TimeTraveler'ın (Kick'te Valorant yayıncısı) tanıtım sayfası, gizlilik po
 TikTok ve Google, otomatik paylaşım izni için bu sayfaların herkese açık olmasını istiyor.
 GitHub Pages ile ücretsiz yayınlanır.
 
-- `index.html` — tanıtım ve hesap bağlantıları
+- `index.html` + `ana.css` — oyun sayfası: Kick yayın şablonları ve video şablonuyla aynı tasarım
+  (metal plaka, kor kesik ayırıcı, videolardaki platform rozetleri)
+- `img/` — profil, kapak, karakter ve arka plan görselleri; `img/simgeler/` platform logoları (Simple Icons, CC0)
 - `gizlilik.html` — gizlilik politikası
 - `sartlar.html` — kullanım şartları
