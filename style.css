@@ -1,0 +1,37 @@
+/* iTimeTraveler sitesi: Kick yayın şablonlarıyla aynı renkler (duman, zırh, kor) */
+:root {
+  --duman: #121417;
+  --panel: #1b1e22;
+  --zirh: #575b5e;
+  --kor: #ff8a1f;
+  --alev: #ffb347;
+  --kemik: #efe7da;
+  --soluk: #a9a299;
+}
+* { box-sizing: border-box; }
+html { background: var(--duman); }
+body {
+  margin: 0; color: var(--kemik); background: var(--duman);
+  font: 400 17px/1.65 'Barlow', system-ui, sans-serif;
+}
+a { color: var(--alev); }
+a:focus-visible { outline: 2px solid var(--kor); outline-offset: 3px; }
+.kapak { display: block; width: 100%; max-height: 340px; object-fit: cover; border-bottom: 3px solid var(--kor); }
+main { max-width: 760px; margin: 0 auto; padding: 32px 22px 64px; }
+.kimlik { display: flex; gap: 18px; align-items: center; margin-top: -78px; }
+.kimlik img { width: 112px; height: 112px; border-radius: 50%; border: 4px solid var(--duman); }
+.kimlik h1 { margin: 54px 0 0; }
+h1, h2 { font-family: 'Oswald', sans-serif; font-weight: 600; letter-spacing: .5px; line-height: 1.2; }
+h1 { font-size: 2.3rem; }
+h2 { font-size: 1.35rem; color: var(--alev); margin-top: 2.2em; }
+.yan { color: var(--soluk); }
+ul.baglantilar { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+ul.baglantilar a {
+  display: block; padding: 12px 16px; background: var(--panel); border-left: 3px solid var(--kor);
+  color: var(--kemik); text-decoration: none;
+}
+ul.baglantilar a:hover { background: #24282d; }
+ul.baglantilar span { display: block; color: var(--soluk); font-size: .9rem; }
+footer { border-top: 1px solid #2c3035; margin-top: 48px; padding-top: 18px; color: var(--soluk); font-size: .95rem; }
+footer a { margin-right: 18px; }
+.dil { border-top: 1px dashed #2c3035; margin-top: 40px; padding-top: 8px; }
