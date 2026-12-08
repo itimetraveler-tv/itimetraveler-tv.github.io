@@ -3,54 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>iTimeTraveler · Valorant klipleri</title>
-<meta name="description" content="TimeTraveler: Kick'te Valorant yayınları ve yayınlardan çıkan klipler.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Oswald:wght@600&display=swap">
-<link rel="stylesheet" href="style.css">
+<title>iTimeTraveler · Valorant</title>
+<meta name="description" content="iTimeTraveler: Kick'te canlı Valorant, en iyi anlar YouTube, TikTok, Instagram ve Facebook'ta.">
+<meta property="og:title" content="iTimeTraveler · Valorant">
+<meta property="og:description" content="Kick'te canlı Valorant. Clutch'lar, seriler ve en iyi anlar.">
+<meta property="og:image" content="https://itimetraveler-tv.github.io/img/kapak.jpg">
+<meta name="theme-color" content="#121417">
 <link rel="icon" href="img/profil.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Rajdhani:wght@500;600;700&family=Chakra+Petch:wght@700&family=Roboto:wght@700&family=TikTok+Sans:wght@800&family=Outfit:wght@600&family=Figtree:wght@800&display=swap">
+<link rel="stylesheet" href="ana.css">
 </head>
 <body>
-<img class="kapak" src="img/kapak.jpg" alt="iTimeTraveler: Valorant klipleri, Kick'te canlı yayın">
+<canvas id="kivilcim" aria-hidden="true"></canvas>
+<div class="atmosfer" aria-hidden="true"></div>
+
+<button class="dil-dugme" type="button" id="dil" aria-label="Switch to English">EN</button>
+
 <main>
-  <div class="kimlik">
-    <img src="img/profil.jpg" alt="TimeTraveler profil resmi">
-    <h1>TimeTraveler</h1>
+  <!-- Plaka: Kick şablonlarındaki çerçeve (kırık köşeler, metal kenar, kor ışık şeritleri) -->
+  <header class="plaka">
+    <div class="plaka-kenar"><div class="plaka-ic"></div></div>
+    <span class="serit s1"></span><span class="serit s2"></span><span class="serit s3"></span>
+    <span class="dikey d1"></span><span class="dikey d2"></span>
+    <span class="tarama t1"></span>
+    <div class="karakter">
+      <svg class="radar" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="64"/><circle cx="100" cy="100" r="32"/>
+        <path d="M100 0v200M0 100h200"/><path class="tara" d="M100 100 L100 4 A96 96 0 0 1 183 52 Z"/>
+      </svg>
+      <img src="img/karakter.png" alt="" width="376" height="382">
+    </div>
+    <div class="plaka-yazi">
+      <h1>iTimeTraveler</h1>
+      <p class="alt" data-tr="VALORANT KLİPLERİ <b>//</b> KICK'TE CANLI YAYIN" data-en="VALORANT CLIPS <b>//</b> LIVE ON KICK">VALORANT KLİPLERİ <b>//</b> KICK'TE CANLI YAYIN</p>
+    </div>
+    <span class="isim-etiketi">iTimeTraveler</span>
+    <span class="brimstone"><span class="tarama"></span>BRIMSTONE ONLY</span>
+  </header>
+
+  <section class="canli">
+    <p class="ust-etiket"><span class="nokta"></span><span data-tr="Canlı yayın" data-en="Live stream">Canlı yayın</span></p>
+    <a class="rozet kick buyuk" href="https://kick.com/itimetraveler">
+      <span class="simge"><span class="m"></span></span><span class="ad">kick.com/itimetraveler</span>
+    </a>
+  </section>
+
+  <!-- Kor kesik: videolardaki ayırıcının aynısı, kenar ışıkları yanıp söner -->
+  <div class="ayirici" role="presentation">
+    <svg viewBox="0 -40 1080 160" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="govde" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3f42"/><stop offset="1" stop-color="#1b1d1f"/></linearGradient>
+        <filter id="parilti" x="-5%" y="-80%" width="110%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <polygon points="0,30 240,30 280,-26 800,-26 840,30 1080,30 1080,62 850,62 800,100 280,100 230,62 0,62" fill="url(#govde)"/>
+      <g class="isik" fill="none" stroke-linejoin="round" filter="url(#parilti)">
+        <polyline points="0,30 240,30 280,-26 800,-26 840,30 1080,30" stroke="#ffc46b" stroke-width="4.5" vector-effect="non-scaling-stroke"/>
+        <polyline points="0,62 230,62 280,100 800,100 850,62 1080,62" stroke="#ff9a33" stroke-width="3.5" vector-effect="non-scaling-stroke"/>
+      </g>
+      <g class="isik" fill="#ff8a1f"><polygon points="60,40 90,40 82,52 52,52"/><polygon points="100,40 130,40 122,52 92,52"/>
+        <polygon points="950,40 980,40 972,52 942,52"/><polygon points="990,40 1020,40 1012,52 982,52"/></g>
+    </svg>
+    <h2 data-tr="Takip et" data-en="Follow">Takip et</h2>
   </div>
 
-  <p>Selam, ben TimeTraveler. Kick'te Valorant yayını açıyorum, ajanım çoğu zaman Brimstone.
-  Yayınlardan çıkan clutch'lar, seriler ve "bu nasıl oldu şimdi" dedirten anlar kısa videolar
-  olarak aşağıdaki hesaplarda.</p>
+  <!-- Videolardaki rozetlerin aynısı: her platform kendi adresi, logosu ve yazı tipiyle -->
+  <nav class="rozetler" aria-label="Sosyal medya">
+    <a class="rozet youtube" href="https://www.youtube.com/@itimetraveler-tv"><span class="simge"><span class="m"></span></span><span class="ad">@itimetraveler-tv</span></a>
+    <a class="rozet tiktok" href="https://www.tiktok.com/@itimetravelertv"><span class="simge"><span class="m c"></span><span class="m r"></span><span class="m b"></span></span><span class="ad">@itimetravelertv</span></a>
+    <a class="rozet instagram" href="https://www.instagram.com/itimevalorant/"><span class="simge"><span class="m"></span></span><span class="ad">@itimevalorant</span></a>
+    <a class="rozet facebook" href="https://www.facebook.com/1415772531628352"><span class="simge"><span class="m"></span></span><span class="ad">TimeTraveler</span></a>
+  </nav>
 
-  <ul class="baglantilar">
-    <li><a href="https://kick.com/itimetraveler">Kick<span>Canlı yayın</span></a></li>
-    <li><a href="https://www.youtube.com/@itimetraveler-tv">YouTube<span>@itimetraveler-tv</span></a></li>
-    <li><a href="https://www.instagram.com/itimevalorant/">Instagram<span>@itimevalorant</span></a></li>
-    <li><a href="https://www.facebook.com/1415772531628352">Facebook<span>TimeTraveler</span></a></li>
-    <li><a href="https://www.tiktok.com/@itimetravelertv">TikTok<span>@itimetravelertv</span></a></li>
-  </ul>
-
-  <h2>Kısa videolar nasıl hazırlanıyor</h2>
-  <p>Yayın bitince kendi bilgisayarımda çalışan bir program (TimeTraveler Otomasyon) kaydı inceler,
-  güzel anları bulur ve dikey kısa videolar hazırlar. Videoları ben seçer, ben onaylarım; program
-  yalnızca benim kendi hesaplarıma, verdiğim izinle yükleme yapar. Başka kimsenin hesabına erişmez,
-  izleyicilerden veri toplamaz.</p>
-
-  <p>İletişim ve iş birliği: <a href="mailto:itimevalorant@gmail.com">itimevalorant@gmail.com</a></p>
-
-  <div class="dil" lang="en">
-    <h2>About (English)</h2>
-    <p>TimeTraveler streams Valorant on Kick and shares short highlight clips from those streams.
-    TimeTraveler Otomasyon is a desktop tool that runs on the creator's own computer: it finds highlights
-    in the creator's stream recordings, edits vertical clips and, with the creator's permission and
-    approval, uploads them to the creator's own accounts. It does not access anyone else's account and
-    does not collect data from viewers. Contact: <a href="mailto:itimevalorant@gmail.com">itimevalorant@gmail.com</a>.</p>
-  </div>
+  <section class="hakkinda">
+    <p data-tr="Valorant, çoğu zaman Brimstone ile. Maçların tamamı Kick'te canlı; clutch'lar, seriler ve &quot;bu nasıl oldu şimdi&quot; dedirten anlar kısa video olarak YouTube, TikTok, Instagram ve Facebook'ta."
+       data-en="Valorant, mostly on Brimstone. Every match goes out live on Kick; the clutches, the streaks and the &quot;how did that just happen&quot; moments land as short clips on YouTube, TikTok, Instagram and Facebook.">Valorant, çoğu zaman Brimstone ile. Maçların tamamı Kick'te canlı; clutch'lar, seriler ve "bu nasıl oldu şimdi" dedirten anlar kısa video olarak YouTube, TikTok, Instagram ve Facebook'ta.</p>
+    <p class="is-birligi"><span data-tr="İş birliği için" data-en="For collaborations">İş birliği için</span>
+      <a href="mailto:itimevalorant@gmail.com">itimevalorant@gmail.com</a></p>
+  </section>
 
   <footer>
-    <a href="gizlilik.html">Gizlilik politikası / Privacy policy</a>
-    <a href="sartlar.html">Kullanım şartları / Terms of service</a>
+    <a href="gizlilik.html" data-tr="Gizlilik" data-en="Privacy">Gizlilik</a>
+    <a href="sartlar.html" data-tr="Şartlar" data-en="Terms">Şartlar</a>
   </footer>
 </main>
+
+<script>
+// Dil: Türkçe varsayılan, düğmeyle İngilizce (tercih saklanmaz, çerez yok)
+const dugme = document.getElementById('dil');
+dugme.addEventListener('click', () => {
+  const en = document.documentElement.lang !== 'en';
+  document.documentElement.lang = en ? 'en' : 'tr';
+  document.querySelectorAll('[data-tr]').forEach(e => { e.innerHTML = e.dataset[en ? 'en' : 'tr']; });
+  dugme.textContent = en ? 'TR' : 'EN';
+  dugme.setAttribute('aria-label', en ? 'Türkçeye geç' : 'Switch to English');
+});
+
+// Kıvılcımlar: şablonlardaki gibi aşağıdan yukarı süzülen kor parçacıkları
+const tuval = document.getElementById('kivilcim'), c = tuval.getContext('2d');
+const azHareket = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let parcalar = [], G, Y;
+function boyutla() {
+  const o = devicePixelRatio || 1;
+  G = innerWidth; Y = innerHeight; tuval.width = G * o; tuval.height = Y * o; c.setTransform(o, 0, 0, o, 0, 0);
+  parcalar = Array.from({ length: Math.round(G * Y / 9000) }, () => yeni(true));
+}
+function yeni(her_yer) {
+  return { x: Math.random() * G, y: her_yer ? Math.random() * Y : Y + 10, h: .25 + Math.random() * .9,
+           s: .6 + Math.random() * 1.8, r: Math.random() * 6.28, uz: 3 + Math.random() * 9 };
+}
+function ciz() {
+  c.clearRect(0, 0, G, Y);
+  for (const p of parcalar) {
+    if (!azHareket) { p.y -= p.h; p.x += Math.sin(p.r += .012) * .35; if (p.y < -12) Object.assign(p, yeni(false)); }
+    const t = .35 + .65 * (p.y / Y);                     // yükseldikçe söner
+    c.strokeStyle = `rgba(255,${150 + Math.round(60 * Math.random())},60,${t * .85})`;
+    c.lineWidth = p.s; c.beginPath(); c.moveTo(p.x, p.y); c.lineTo(p.x - Math.sin(p.r) * 1.5, p.y + p.uz); c.stroke();
+  }
+  if (!azHareket) requestAnimationFrame(ciz);
+}
+addEventListener('resize', boyutla); boyutla(); ciz();
+</script>
 </body>
 </html>
